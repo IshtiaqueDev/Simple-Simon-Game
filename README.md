@@ -2,7 +2,7 @@
 
 A fun and interactive Simple Simon Game built using HTML, CSS, and JavaScript.
 
--> Features
+Features:  
 Random color sequence generation
 User input tracking
 Level progression system
@@ -10,7 +10,7 @@ Game over detection
 Responsive design
 
 
--> Technologies Used
+Technologies Used:
 HTML
 CSS
 JavaScript

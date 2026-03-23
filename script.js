@@ -60,7 +60,7 @@ for(btn of box){
 
 function userClick(){
     if(level==0){
-        alert('Plz Start the Game');
+        alert('Plz Start the Game By Clicking the Heading or Pressing any Key ! ');
         return;
     }
     let user=this;
