@@ -59,6 +59,10 @@ for(btn of box){
 }
 
 function userClick(){
+    if(level==0){
+        alert('Plz Start the Game');
+        return;
+    }
     let user=this;
     console.log(this);
     blink(user);
