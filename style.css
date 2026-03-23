@@ -1,23 +1,19 @@
- body{
+body{
     text-align: center;
 }
-.btn{
+.container{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    margin: 10px;
+    border: 10px solid black;
     height: 200px;
     width: 200px;
     border-radius: 20%;
-    border: 10px solid black;
-    margin: 1.4rem;
 }
-.btn-container{
-    display: flex;
-    justify-content: center;
-    
-} 
 .red{
     background-color: red;
-}
-.purple{
-    background-color: purple;
 }
 .green{
     background-color: green;
@@ -25,6 +21,12 @@
 .yellow{
     background-color: yellow;
 }
+.purple{
+    background-color: purple;
+}
 .flash{
     background-color: white;
+}
+.p{
+    font-size: 20px;
 }

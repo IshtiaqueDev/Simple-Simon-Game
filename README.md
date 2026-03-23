@@ -16,15 +16,15 @@ CSS
 JavaScript
 
 
-🎯 How to Play
-Press any key to start the game
-Watch the pattern carefully
-Repeat the sequence by clicking the colors
-The sequence gets longer each level
-Game ends if you click the wrong color
+ How to Play  ?
+1. Press any key to start the game
+2. Watch the pattern carefully
+3. Repeat the sequence by clicking the colors
+4. The sequence gets longer each level
+5. Game ends if you click the wrong color
 
 
-📸 Preview
+ Preview
 ![Simon Game UI](./SimpleSimon.PNG)
 
 
