@@ -8,7 +8,7 @@ User input tracking
 Level progression system
 Game over detection
 Responsive design
-
+ 
 
 Technologies Used:
 HTML
